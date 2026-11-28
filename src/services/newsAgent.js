@@ -23,9 +23,9 @@ class NewsAgent {
 
   ensureDefaultHotNews() {
     const current = db.getHotNews();
-    if (!current || !current.content || !current.content.includes("Global AI Infratuzilmasi")) {
+    if (!current || !current.content || !current.content.includes("Oltinning Tarixiy $2,700+/oz")) {
       db.setHotNews({
-        title: "Global AI Infratuzilmasi va Hyperscalers Capex: Blackwell Chiplari va $225Mrd+ Qarzlar Rekordi",
+        title: "Oltinning Tarixiy $2,700+/oz Cho'qqisi, AI Qarzlar Rekordi va Fed Kutilmalari",
         content: knowledge.hotNewsDefault
       });
     }

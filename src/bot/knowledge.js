@@ -262,24 +262,24 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 📱 <i>UWED FIS Tahliliy Manbasi: @uwed_fis</i>`,
 
     finance: `🏦 <b>JAHON MOLIYASI SHARHI (GLOBAL FINANCE)</b>
-🗓 <i>Haftalik Tahlil | Manba: Fed, ECB & Trading Economics</i>
+🗓 <i>Haftalik Tahlil | Manba: Fed, ECB & CME FedWatch</i>
 ━━━━━━━━━━━━━━━━━━━━
 
 🏛 <b>1. AQSH Federal Zaxira Tizimi (Fed) Siyosati</b>
-├ • <b>Amaldagi Stavka:</b> <code>3.75% – 4.00%</code> (4.00% darajasida)
-├ • <b>Inflyatsion Bosim:</b> Sentyabr oyi CPI ko'rsatkichi <code>3.7%</code> ga tezlashdi (oldingi oyda 3.4%), ishlab chiqaruvchilar narxlari indeksi (PPI) esa <code>6.3%</code> o'sdi
-├ • <b>Yaqin Kutilma:</b> Dekabr yig'ilishida stavka bo'yicha 25 b.p. o'zgarish ehtimoli muhokama qilinmoqda; Fed rasmiylari qat'iylikni saqlamoqda
-├ • <b>Stavka Trayektoriyasi:</b> 2026 Q4: <code>4.25%</code> ➔ 2027: <code>4.25%</code> ➔ 2028: <code>4.00%</code>
+├ • <b>Amaldagi Stavka:</b> <code>3.75% – 4.00%</code> (4.00% yuqori darajada)
+├ • <b>Dekabr FOMC Kutilmasi:</b> CME FedWatch fyucherslari 25 b.p. pasaytirish ehtimolini <code>68%</code> ga baholamoqda; bozor inflyatsiya sekinlashuviga tayanmoqda
+├ • <b>US 10-Year Treasuries:</b> 10 yillik davlat obligatsiyalari daromadliligi <code>4.18% – 4.22%</code> atrofida barqarorlashmoqda
+├ • <b>Stavka Trayektoriyasi:</b> 2026 Q4: <code>3.75%–4.00%</code> ➔ 2027: <code>3.50%</code> ➔ 2028: <code>3.25%</code>
 └ • <b>Fed Islohoti:</b> Rais Kevin Uorsh 2027-yildan stavkalar bo'yicha ovoz berish yig'ilishlari sonini qisqartirishini ma'lum qildi
 
 💶 <b>2. Yevropa Markaziy Banki (ECB) va BOJ</b>
-├ • <b>ECB Qarori:</b> Yevrozona inflyatsiyasi va sust iqtisodiy o'sish fonida foiz stavkalari muvozanatlashtirilmoqda
-└ • <b>Yaponiya Banki (BOJ):</b> Tarixiy manfiy stavkalar davridan so'ng, iensani mustahkamlash maqsadida stavkalarni bosqichma-bosqich ko'tarishga tayyorlanmoqda
+├ • <b>ECB Qarori:</b> Yevrozona inflyatsiyasining 2.0% ga yaqinlashuvi fonida foiz stavkalari bosqichma-bosqich pasaytirilmoqda
+└ • <b>Yaponiya Banki (BOJ):</b> Tarixiy manfiy stavkalar davridan so'ng, iensani mustahkamlash maqsadida stavkalarni 2027 boshida navbatdagi ko'tarishga tayyorlanmoqda
 
 💵 <b>3. Giperskeylerlar Qarzi va Obligatsiyalar</b>
 ├ • <b>$225B Texnologik Emissiya:</b> Yirik giperskeylerlar (Microsoft, Amazon, Meta, Alphabet) yil boshidan buyon <code>$225 milliard</code>lik investitsiya darajasidagi qarz chiqardi — bu ularning o'tgan 4 yillik jami emissiyasidan ko'p!
 ├ • <b>AQSH Davlat Qarzi:</b> <code>$40 trillion</code> chegarasidan oshdi
-└ • <b>US 10-Year Treasuries:</b> 10 yillik davlat obligatsiyalari daromadliligi <code>4.15% – 4.30%</code> atrofida tebranmoqda
+└ • <b>AI Infratuzilma Obligatsiyalari:</b> Ma'lumotlar markazlari va toza energiya ta'minoti yangi korporativ qarz bozorining 45% ini egalladi
 ━━━━━━━━━━━━━━━━━━━━
 📱 <i>UWED FIS Tahliliy Manbasi: @uwed_fis</i>`,
 
@@ -306,7 +306,7 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 📱 <i>UWED FIS Tahliliy Manbasi: @uwed_fis</i>`,
 
     economy: `🌐 <b>JAHON IQTISODI SHARHI (GLOBAL ECONOMY)</b>
-🗓 <i>Haftalik Tahlil | Manba: McKinsey & Jahon Banki</i>
+🗓 <i>Haftalik Tahlil | Manba: McKinsey, Jahon Banki & WGC</i>
 ━━━━━━━━━━━━━━━━━━━━
 
 📊 <b>1. Global YaIM va Makro Dinamika</b>
@@ -315,12 +315,12 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 └ • <b>Savdo Protektsionizmi:</b> Ta'minot zanjirlarining mintaqaviylashuvi (Near-shoring) xalqaro logistika xarajatlarini oshirmoqda
 
 🟡 <b>2. Qimmatbaho Metallar va Xomashyo</b>
-├ • <b>Oltin (XAU/USD) Tarixiy Cho'qqida:</b> <code>$2,650 – $2,700/untsiya</code>. Jahon markaziy banklari (Xitoy, Hindiston, Yaqin Sharq) tomonidan AQSH dollaridan qochish va zaxiralarni oltinga diversifikatsiya qilish oqimi rekord narxlarni ta'minlamoqda
-├ • <b>O'zbekiston Uchun Naf:</b> Oltin eksporti mamlakat jami eksportining <code>~30%</code> ini tashkil qilgani sababli oltin narxining yuqoriligi so'm kursini bevosita himoya qilmoqda
-└ • <b>Brent Nefti:</b> <code>$72 – $75/barrel</code>. OPEK+ qat'iy kvotalari va Yaqin Sharq geosiyosiy tarangligi narxni $70 dan pastga tushishdan saqlamoqda
+├ • <b>Oltin (XAU/USD) Tarixiy Cho'qqida:</b> <code>$2,695 – $2,720/untsiya</code>. Jahon markaziy banklari (Xitoy PBOC, Hindiston RBI, Yaqin Sharq) tomonidan AQSH dollaridan qochish va zaxiralarni oltinga diversifikatsiya qilish oqimi rekord narxlarni ta'minlamoqda
+├ • <b>O'zbekiston Uchun Naf:</b> Oltin eksporti mamlakat jami eksportining <code>~30%</code> ini tashkil qilgani sababli oltin narxining yuqoriligi tashqi savdo balansini mustahkamlab, so'm kursini bevosita himoya qilmoqda
+└ • <b>Brent Nefti:</b> <code>$73 – $76/barrel</code>. OPEK+ qat'iy kvotalari va Yaqin Sharq geosiyosiy tarangligi narxni $70 dan pastga tushishdan saqlamoqda
 
 🚢 <b>3. Transport va Tranzit Yo'laklari</b>
-├ • <b>"O'rta Koridor" (Trans-Kaspiy):</b> Xitoy – Markaziy Osiyo – Kavkaz – Yevropa yo'nalishida yuk tashish hajmi yillik <code>22%</code> ga oshdi
+├ • <b>"O'rta Koridor" (Trans-Kaspiy):</b> Xitoy – Markaziy Osiyo – Kavkaz – Yevropa yo'nalishida yuk tashish hajmi yillik <code>24%</code> ga oshdi
 └ • <b>Tranzit Afzalligi:</b> Qizil dengizdagi xatarlar sababli quruqlikdagi temir yo'l yo'laklariga global talab keskin kuchaydi
 ━━━━━━━━━━━━━━━━━━━━
 📱 <i>UWED FIS Tahliliy Manbasi: @uwed_fis</i>`,
@@ -349,24 +349,24 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
   },
 
   // Kun qizg'in xabari (Flash Breaking News - Jahon Moliyasi va Global Bozorlar)
-  hotNewsDefault: `🔥 <b>KUN QIZG'IN XABARI | JAHON MOLIYASI FLASH INSIGHT</b>
+  hotNewsDefault: `🔥 <b>KUN QIZG'IN XABARI | JAHON MOLIYASI & BOZORLAR FLASH</b>
 🗓 <i>Sana: 2026-yil, 28-noyabr</i>
 ━━━━━━━━━━━━━━━━━━━━
 
-⚡️ <b>Global AI Infratuzilmasi va Hyperscalers Capex: Blackwell Chiplari Defitsiti va $225Mrd+ Korporativ Qarzlar Rekordi!</b>
+⚡️ <b>Oltinning Tarixiy $2,700+/oz Cho'qqisi, Giperskeylerlarning $225Mrd+ Qarz Emissiyasi va Fed Dekabr Yig'ilishi Kutilmalari!</b>
 
-📌 <b>Asosiy Voqea (NVIDIA Q3 Yakunlari & Wall Street Tahlili):</b>
-NVIDIA korporatsiyasining 3-moliyaviy chorakdagi tarixiy <b>$115.8 milliardlik</b> daromadi (+103%) va <b>$65.3 milliardlik</b> sof foydasi e'lon qilinishi ortidan jahon moliya bozorlarida yangi kapitallashuv to'lqini davom etmoqda.
+📌 <b>Asosiy Voqea (Global Makro & Tovar Bozorlari Sharhi):</b>
+Xalqaro moliya bozorlarida investorlar kapitalni riskli aktivlardan xavfsiz bandargohlarga (oltin va davlat obligatsiyalari) hamda real texnologik infratuzilmaga yo'naltirishi hisobiga Oltin (XAU/USD) <b>$2,710/untsiya</b> atrofida yangi tarixiy rekord cho'qqilarni mustahkamlamoqda.
 
 💰 <b>Moliyaviy Raqamlar va Bozor Ko'rsatkichlari:</b>
-• <b>Data Center va AI Daromadi:</b> Rekord darajadagi <b>$107.6 milliard</b> (yillik 110% o'sish);
-• <b>Blackwell GB200 Navbati:</b> Yangi avlod hisoblash klasterlari bo'yicha yetkazib berish muddati (lead time) <b>36–52 hafta</b> (1 yil) darajasida taqchillik saqlanib qolmoqda;
-• <b>Giperskeylerlar Qarz Emissiyasi:</b> Microsoft, Alphabet, Meta va Amazon sun'iy intellekt infratuzilmasi, suyuqlik bilan sovutish tizimlari (liquid cooling) va energiya uchun yil boshidan buyon <b>$225 milliardlik</b> obligatsiyalar chiqardi;
-• <b>Aksiyadorlarga Qaytarilgan Kassa:</b> Buyback va dividendlar orqali aksiyadorlarga <b>$28.1 milliard</b> naqd kassa qaytarildi, qayta sotib olish dasturi <b>$150 milliardga</b> yetkazildi;
-• <b>Oltin va Bozor Diversifikatsiyasi:</b> Jahon markaziy banklari va suveren fondlar zaxiralarni diversifikatsiya qilishi hisobiga Oltin (XAU) <b>$2,670 – $2,700/oz</b> oralig'ida mustahkam turibdi.
+• <b>Oltin (XAU/USD) Dinamikasi:</b> Bir untsiya oltin narxi <b>$2,695 – $2,720</b> koridorida barqarorlashdi. Xitoy (PBOC), Hindiston va Yaqin Sharq markaziy banklarining dedollarizatsiya xaridlari oltin talabini 28% ga oshirdi;
+• <b>O'zbekiston So'miga Himoya:</b> Oltin eksporti mamlakat jami eksportining <b>~30% qismini</b> tashkil qilgani bois, yuqori narxlar O'zbekiston tashqi savdo balansini mustahkamlab, so'm kursiga to'g'ridan-to'g'ri likvidlik qalqonini taqdim etmoqda;
+• <b>Fed Dekabr FOMC Kutilmasi:</b> Amaldagi stavka <code>3.75% – 4.00%</code>. CME FedWatch fyucherslari 25 bazis punktli pasaytirish ehtimolini <b>68% ga</b> baholamoqda; AQSH 10 yillik Treasuries daromadliligi <b>4.18% – 4.22%</b> oralig'ida tebranmoqda;
+• <b>Giperskeylerlar Capex va Qarzlar:</b> Microsoft, Alphabet, Meta va Amazon sun'iy intellekt infratuzilmasi va toza energiya uchun yil boshidan buyon <b>$225 milliardlik</b> obligatsiyalar chiqardi;
+• <b>Blackwell GB200 Taqchilligi:</b> NVIDIA hisoblash klasterlariga yetkazib berish muddati (lead time) <b>36–52 hafta</b> darajasida qat'iy saqlanib, hisoblash quvvati asosiy to'siq bo'lib qolmoqda.
 
 💡 <b>Bozorga Ta'siri va FIS Tahlilchi Xulosasi:</b>
-Hisoblash quvvati (Compute) va energiya infratuzilmasi yangi zamonaviy iqtisodiyotning "raqamli nefti"ga aylandi. Suyuqlik bilan sovutish tizimlari va quvvat generatorlari ishlab chiqaruvchilari korporativ venchur bitimlarida eng yuqori multiplikatorlarga ega bo'lmoqda.
+2026-yil oxiriga kelib global moliya arxitekturasida ikkita asosiy qutb shakllanmoqda: yuqori likvidlikka ega xavfsiz aktivlar (Oltin va Treasuries) hamda uzoq muddatli AI infratuzilmasi (Data center va energiya). Portfel boshqaruvchilariga ushbu diversifikatsiyani chuqur inobatga olish tavsiya etiladi.
 
 ━━━━━━━━━━━━━━━━━━━━
 🤖 <i>Avtomatlashtirilgan FIS Global News Agent tomonidan uzatildi.</i>
