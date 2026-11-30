@@ -23,9 +23,9 @@ class NewsAgent {
 
   ensureDefaultHotNews() {
     const current = db.getHotNews();
-    if (!current || !current.content || !current.content.includes("Oltinning Tarixiy $2,700+/oz")) {
+    if (!current || !current.content || !current.content.includes("S&P 500 Rekordi (7,297p)")) {
       db.setHotNews({
-        title: "Oltinning Tarixiy $2,700+/oz Cho'qqisi, AI Qarzlar Rekordi va Fed Kutilmalari",
+        title: "S&P 500 Rekordi (7,297p), Brent $92.25, Oltin $2,700+/oz va So'm Barqarorligi",
         content: knowledge.hotNewsDefault
       });
     }

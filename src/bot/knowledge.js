@@ -165,7 +165,7 @@ Duolingo oylik 80+ million aktiv o'quvchilarga ega, ammo ularning atigi 8.6% i p
 
   // Bozor tahlili markazi (Bosh menyu)
   digestHub: `📊 <b>UWED FIS — Bozor Tahlili va Makroiqtisodiyot Markazi</b>
-🗓 <i>Davr: 2026-yil, 28-noyabr (Haftalik Tahlil)</i>
+🗓 <i>Davr: 2026-yil, 30-noyabr (Haftalik Tahlil)</i>
 
 Bozor tahlili bo'limiga xush kelibsiz! O'qishga qulay bo'lishi uchun ma'lumotlar ikkita mustaqil yo'nalishga ajratildi:
 
@@ -179,7 +179,7 @@ Toshkent Fond Birjasi (UZSE), xalqaro moliya bozorlari (Fed, S&P 500), oltin va 
 
   // 1-Bo'lim: Asosiy Makro Raqamlar (O'ta qulay mobil formatda)
   macroNumbers: `📊 <b>O'ZBEKISTONNING ASOSIY MAKRO RAQAMLARI</b>
-🗓 <i>Davr: 2025-yil yakunlari & 2026-yil prognozlari</i>
+🗓 <i>Davr: 2025-yil yakunlari & 2026-yil prognozlari (30-Noyabr 2026)</i>
 ━━━━━━━━━━━━━━━━━━━━
 
 🏛 <b>1. Markaziy Bank Asosiy Stavkasi</b>
@@ -188,24 +188,25 @@ Toshkent Fond Birjasi (UZSE), xalqaro moliya bozorlari (Fed, S&P 500), oltin va 
 └ • <b>Maqsad:</b> Inflyatsiyani jilovlash va narxlar barqarorligi
 
 📈 <b>2. Yalpi Ichki Mahsulot (YaIM / GDP)</b>
-├ • <b>YaIM hajmi:</b> <code>$147.0 mlrd</code> (+7.7% yuqori o'sish)
+├ • <b>YaIM hajmi:</b> <code>$147.0 mlrd</code> (+8.3% yuqori 9 oylik sur'at)
 ├ • <b>Aholi jon boshiga:</b> <code>$3,846</code>
-└ • <b>2026 prognozi:</b> <code>6.5% – 7.0%</code> barqaror o'sish
+└ • <b>2026 prognozi:</b> <code>7.5% – 8.0%</code> barqaror o'sish
 
 🎯 <b>3. Inflyatsiya Ko'rsatkichlari (CPI)</b>
-├ • <b>Yillik umumiy inflyatsiya:</b> <code>7.3%</code> (2024-yildagi 9.8% dan pasaygan)
-├ • <b>Bazaviy inflyatsiya:</b> <code>5.7%</code>
-└ • <b>2026-yil kutilmasi:</b> <code>~6.5%</code> atrofida
+├ • <b>Yillik umumiy inflyatsiya:</b> <code>6.4%</code> (2024-yildagi 9.8% dan pasaygan)
+├ • <b>Bazaviy inflyatsiya:</b> <code>5.5%</code>
+└ • <b>O'rta muddatli target:</b> <code>5.0%</code> (2027-yil oxiriga)
 
 💱 <b>4. Valyuta Kursi (USD / UZS)</b>
-├ • <b>Bozor koridori:</b> <code>12,242 – 12,800 so'm</code>
-├ • <b>Trend:</b> Oltin tushumlari va qat'iy stavka hisobiga barqaror
-└ • <b>2026 kutilmasi:</b> Keskin siljishlarsiz mo''tadil dinamika
+├ • <b>CBU Rasmiy Kursi:</b> <code>12,017.70 so'm</code>
+├ • <b>Bozor koridori:</b> <code>12,015 – 12,500 so'm</code>
+├ • <b>Trend:</b> Rekord oltin tushumlari va 14.0% lik stavka hisobiga mustahkam
+└ • <b>2026 kutilmasi:</b> Keskin siljishlarsiz barqaror dinamika
 
 🌐 <b>5. Tashqi Savdo Aylanmasi</b>
 ├ • <b>Jami savdo:</b> <code>$81.2 mlrd</code> (+20.7%)
 ├ • <b>Eksport:</b> <code>$33.8 mlrd</code> (+24%)
-├ • <b>Oltin eksporti ulushi:</b> Eksportning <code>~30%</code> qismi
+├ • <b>Oltin eksporti ulushi:</b> Eksportning <code>~30%</code> qismi ($2,700+/oz cho'qqisi)
 ├ • <b>Import hajmi:</b> <code>$47.3 mlrd</code> (+18.5%)
 └ • <b>Xizmatlar eksporti:</b> <code>$9.8 mlrd</code> (+28.9%)
 
@@ -221,14 +222,14 @@ Toshkent Fond Birjasi (UZSE), xalqaro moliya bozorlari (Fed, S&P 500), oltin va 
 
   // Hafta yangiliklari kategoriyalari markazi (5 ta alohida yo'nalish)
   newsHub: `📰 <b>UWED FIS — Haftalik Tahliliy Yangiliklar Markazi</b>
-🗓 <i>Davr: 2026-yil, 28-noyabr (Haftalik Tahlil)</i>
+🗓 <i>Davr: 2026-yil, 30-noyabr (Haftalik Tahlil)</i>
 
 O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga ajratildi:
 
 🇺🇿 <b>1. O'zbekiston</b> — Milliy IPO dasturlari (Uzbekistan Airways, SQB), MB stavkasi kutilmalari va YaIM.
-🏦 <b>2. Jahon Moliyasi</b> — AQSH Fed va ECB stavkalari, inflyatsiya targetlari, US Treasuries va $225B texno-qarzlar.
+🏦 <b>2. Jahon Moliyasi</b> — S&P 500 (7,297p), AQSH Fed va ECB stavkalari, inflyatsiya targetlari, US Treasuries va $225B texno-qarzlar.
 💼 <b>3. Jahon Investitsiya</b> — Global $227B IPO rekordi (Anthropic, SpaceX, OpenAI), M&A va J.P. Morgan venchur tahlili.
-🌐 <b>4. Jahon Iqtisodi</b> — Oltin rekordi ($2,650–$2,700/oz), Brent nefti va global YaIM o'sishi.
+🌐 <b>4. Jahon Iqtisodi</b> — Brent nefti sakrashi ($92.25/bbl), Oltin rekordi ($2,700+/oz) va global YaIM o'sishi.
 🚀 <b>5. Startap Tizimi</b> — AI mega-raundlari (80% kapital ulushi), xAI ($250B) va orbital hisoblash infratuzilmasi.
 
 👇 <i>Kerakli tahlil bo'limini tanlang:</i>`,
@@ -249,10 +250,10 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 ├ • <b>Franklin Templeton va NIF:</b> Mazkur aktivlar AQSHning <i>Franklin Templeton</i> boshqaruvidagi Milliy investitsiya jamg'armasi (NIF) portfeliga kiritilgan.
 └ • <b>$692M Tushum:</b> Jamg'arma aksiyalarining <code>35.45%</code> i London (LSE GDR) va Toshkent (UZSE) birjalarida joylashtirilib, davlat byudjetiga <b>$692 million</b> keltirdi. Investorlar kunida $2.5T lik portfelga ega 250 dan ortiq xorijiy investor qatnashdi.
 
-🏛 <b>2. Markaziy Bank Foiz Stavkasi va Kutilmalar</b>
-├ • <b>Amaldagi Stavka:</b> <code>14.00%</code> (martdan buyon o'zgarishsiz qat'iy saqlanmoqda; 16-dekabr yig'ilishida ham 14% saqlanishi kutilmoqda)
-├ • <b>Stavka Prognozi (Trading Economics & CBU):</b> 2026 Q4: <code>14.0%</code> ➔ 2027: <code>13.0%</code> ➔ 2028: <code>12.0%</code>
-├ • <b>Inflyatsiya Dinamikasi:</b> Yillik inflyatsiya <code>6.4%</code> (bazaviy <code>5.5%</code>), aholi kutilmasi <code>9.1%</code>. Yil yakuni prognozi <code>7.0%</code> atrofida
+🏛 <b>2. Markaziy Bank Foiz Stavkasi va Valyuta Barqarorligi</b>
+├ • <b>Amaldagi Stavka:</b> <code>14.00%</code> (16-dekabr yil yakuniy boshqaruv yig'ilishida ham 14% saqlanishi kutilmoqda)
+├ • <b>CBU Rasmiy Kursi:</b> 1 AQSH dollari = <code>12,017.70 so'm</code> darajasida mustahkam saqlanmoqda
+├ • <b>Inflyatsiya Dinamikasi:</b> Yillik inflyatsiya <code>6.4%</code> (bazaviy <code>5.5%</code>), aholi kutilmasi <code>9.1%</code>. Yil yakuni prognozi <code>6.8%–7.0%</code> atrofida
 └ • <b>O'rta Muddatli Target:</b> Markaziy bank <code>5.0%</code> lik inflyatsiya targetiga 2027-yil oxiriga borib erishishni maqsad qilgan
 
 📈 <b>3. Makroiqtisodiy Sur'at</b>
@@ -265,10 +266,11 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 🗓 <i>Haftalik Tahlil | Manba: Fed, ECB & CME FedWatch</i>
 ━━━━━━━━━━━━━━━━━━━━
 
-🏛 <b>1. AQSH Federal Zaxira Tizimi (Fed) Siyosati</b>
+🏛 <b>1. AQSH Federal Zaxira Tizimi (Fed) Siyosati & S&P 500</b>
+├ • <b>S&P 500 Tarixiy Yuqori:</b> <code>7,297.49 punkt</code> (+1.60% ga sakrash bilan texno-sektordagi kuchli ishonchni tasdiqladi)
 ├ • <b>Amaldagi Stavka:</b> <code>3.75% – 4.00%</code> (4.00% yuqori darajada)
 ├ • <b>Dekabr FOMC Kutilmasi:</b> CME FedWatch fyucherslari 25 b.p. pasaytirish ehtimolini <code>68%</code> ga baholamoqda; bozor inflyatsiya sekinlashuviga tayanmoqda
-├ • <b>US 10-Year Treasuries:</b> 10 yillik davlat obligatsiyalari daromadliligi <code>4.18% – 4.22%</code> atrofida barqarorlashmoqda
+├ • <b>US 10-Year Treasuries:</b> 10 yillik davlat obligatsiyalari daromadliligi <code>4.93% – 4.94%</code> atrofida tebranmoqda
 ├ • <b>Stavka Trayektoriyasi:</b> 2026 Q4: <code>3.75%–4.00%</code> ➔ 2027: <code>3.50%</code> ➔ 2028: <code>3.25%</code>
 └ • <b>Fed Islohoti:</b> Rais Kevin Uorsh 2027-yildan stavkalar bo'yicha ovoz berish yig'ilishlari sonini qisqartirishini ma'lum qildi
 
@@ -297,7 +299,7 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 ├ • <b>Anthropic ("ANT"):</b> Nasdaq birjasida har bir aksiyani <code>$83</code> dan sotib, <b>$81 milliarddan ortiq</b> mablag' jalb qildi (kapitallashuvi <code>~$1.5 trillion</code>)
 ├ • <b>SpaceX:</b> 2026-yil iyun oyida <b>$75 milliard</b> mablag' jalb qildi; aksiyalar uchun 1 yildan ortiq bosqichli <i>lockup</i> cheklovi belgilandi
 ├ • <b>OpenAI (2027 kutilmasi):</b> <code>$1.4 trillion</code> baholashda $30 milliardgacha mablag' jalb qilishni rejalashtirgan, CFO Sara Friar 2027-yilda listing bo'lishini bildirdi
-└ • <b>Databricks:</b> <code>$190 milliard</code> baholanish bilan IPO arafasida
+└ • <b>NVIDIA ($150.49):</b> Blackwell chiplariga bo'lgan kuchli talab hisobiga bozor kapitallashuvini eng yuqori pog'onada ushlab turibdi
 
 📊 <b>3. MSCI: Likvidlik va Venchur Fondlari Tahlili</b>
 ├ • <b>NAV Tarkibi O'zgarishi:</b> SpaceX va Anthropic listingi fonida ommaviy aksiyalar ulushi global VC fondlari portfelining <code>20%</code> ga yetishi kutilmoqda
@@ -314,10 +316,10 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 ├ • <b>AI Infratuzilma Boomi (McKinsey):</b> AI ma'lumotlar markazlarini quvvat bilan ta'minlash va suyuqlik bilan sovutish (liquid cooling) bozorida infratuzilma kapital xarajatlari (Capex) 40% ga tezlashdi
 └ • <b>Savdo Protektsionizmi:</b> Ta'minot zanjirlarining mintaqaviylashuvi (Near-shoring) xalqaro logistika xarajatlarini oshirmoqda
 
-🟡 <b>2. Qimmatbaho Metallar va Xomashyo</b>
+🟡 <b>2. Qimmatbaho Metallar va Energiya Xomashyosi</b>
 ├ • <b>Oltin (XAU/USD) Tarixiy Cho'qqida:</b> <code>$2,695 – $2,720/untsiya</code>. Jahon markaziy banklari (Xitoy PBOC, Hindiston RBI, Yaqin Sharq) tomonidan AQSH dollaridan qochish va zaxiralarni oltinga diversifikatsiya qilish oqimi rekord narxlarni ta'minlamoqda
 ├ • <b>O'zbekiston Uchun Naf:</b> Oltin eksporti mamlakat jami eksportining <code>~30%</code> ini tashkil qilgani sababli oltin narxining yuqoriligi tashqi savdo balansini mustahkamlab, so'm kursini bevosita himoya qilmoqda
-└ • <b>Brent Nefti:</b> <code>$73 – $76/barrel</code>. OPEK+ qat'iy kvotalari va Yaqin Sharq geosiyosiy tarangligi narxni $70 dan pastga tushishdan saqlamoqda
+└ • <b>Brent Nefti Sakrashi:</b> <code>$92.25/barrel</code> (+1.55% kunlik o'sish). OPEK+ qat'iy kvotalari va Yaqin Sharq geosiyosiy xatarlari narxni yuqori darajada ushlab turibdi
 
 🚢 <b>3. Transport va Tranzit Yo'laklari</b>
 ├ • <b>"O'rta Koridor" (Trans-Kaspiy):</b> Xitoy – Markaziy Osiyo – Kavkaz – Yevropa yo'nalishida yuk tashish hajmi yillik <code>24%</code> ga oshdi
@@ -350,23 +352,24 @@ O'zbekiston va jahon moliya bozoridagi eng sara tahlillar 5 ta aniq yo'nalishga 
 
   // Kun qizg'in xabari (Flash Breaking News - Jahon Moliyasi va Global Bozorlar)
   hotNewsDefault: `🔥 <b>KUN QIZG'IN XABARI | JAHON MOLIYASI & BOZORLAR FLASH</b>
-🗓 <i>Sana: 2026-yil, 28-noyabr</i>
+🗓 <i>Sana: 2026-yil, 30-noyabr</i>
 ━━━━━━━━━━━━━━━━━━━━
 
-⚡️ <b>Oltinning Tarixiy $2,700+/oz Cho'qqisi, Giperskeylerlarning $225Mrd+ Qarz Emissiyasi va Fed Dekabr Yig'ilishi Kutilmalari!</b>
+⚡️ <b>S&P 500 Rekordi (7,297p), Brent Neftining $92.25/bbl gacha Sakrashi, Oltinning $2,700+/oz Cho'qqisi va So'm Kursining Barqarorligi!</b>
 
 📌 <b>Asosiy Voqea (Global Makro & Tovar Bozorlari Sharhi):</b>
-Xalqaro moliya bozorlarida investorlar kapitalni riskli aktivlardan xavfsiz bandargohlarga (oltin va davlat obligatsiyalari) hamda real texnologik infratuzilmaga yo'naltirishi hisobiga Oltin (XAU/USD) <b>$2,710/untsiya</b> atrofida yangi tarixiy rekord cho'qqilarni mustahkamlamoqda.
+Xalqaro moliya bozorlarida investorlar kapitalni riskli texnologik yetakchilarga va barqaror tovar aktivlariga (oltin va energiya) yo'naltirishi hisobiga S&P 500 indeksi <b>7,297.49 punktga</b> chiqdi, Brent nefti esa <b>$92.25/barrelga</b> ko'tarildi. Oltin (XAU/USD) <b>$2,710/untsiya</b> atrofida mustahkam saqlanib, O'zbekiston so'mining <b>12,017.70 so'm</b> darajasida barqaror turishini ta'minlamoqda.
 
 💰 <b>Moliyaviy Raqamlar va Bozor Ko'rsatkichlari:</b>
-• <b>Oltin (XAU/USD) Dinamikasi:</b> Bir untsiya oltin narxi <b>$2,695 – $2,720</b> koridorida barqarorlashdi. Xitoy (PBOC), Hindiston va Yaqin Sharq markaziy banklarining dedollarizatsiya xaridlari oltin talabini 28% ga oshirdi;
-• <b>O'zbekiston So'miga Himoya:</b> Oltin eksporti mamlakat jami eksportining <b>~30% qismini</b> tashkil qilgani bois, yuqori narxlar O'zbekiston tashqi savdo balansini mustahkamlab, so'm kursiga to'g'ridan-to'g'ri likvidlik qalqonini taqdim etmoqda;
-• <b>Fed Dekabr FOMC Kutilmasi:</b> Amaldagi stavka <code>3.75% – 4.00%</code>. CME FedWatch fyucherslari 25 bazis punktli pasaytirish ehtimolini <b>68% ga</b> baholamoqda; AQSH 10 yillik Treasuries daromadliligi <b>4.18% – 4.22%</b> oralig'ida tebranmoqda;
-• <b>Giperskeylerlar Capex va Qarzlar:</b> Microsoft, Alphabet, Meta va Amazon sun'iy intellekt infratuzilmasi va toza energiya uchun yil boshidan buyon <b>$225 milliardlik</b> obligatsiyalar chiqardi;
-• <b>Blackwell GB200 Taqchilligi:</b> NVIDIA hisoblash klasterlariga yetkazib berish muddati (lead time) <b>36–52 hafta</b> darajasida qat'iy saqlanib, hisoblash quvvati asosiy to'siq bo'lib qolmoqda.
+• <b>S&P 500 Indeksi:</b> <b>7,297.49 punkt</b> (+1.60% o'sish). Texnologik va AI infratuzilma kompaniyalari (NVIDIA $150.49) indeks o'sishining asosiy drayveri bo'lib qolmoqda;
+• <b>Brent Nefti Sakrashi:</b> Bir barrel Brent nefti narxi <b>$92.25</b> ga chiqdi (+1.55% kunlik o'sish). OPEK+ kvotalari va ta'minot zanjiri xatarlari energiya bozorini qizdirmoqda;
+• <b>Oltin (XAU/USD) Dinamikasi:</b> Bir untsiya oltin narxi <b>$2,695 – $2,720</b> koridorida barqaror. Xitoy (PBOC), Hindiston va Yaqin Sharq markaziy banklarining zaxiralarni diversifikatsiya qilish oqimi rekord narxlarni kafolatlamoqda;
+• <b>O'zbekiston So'miga Himoya:</b> CBU rasmiy kursi <b>12,017.70 so'm</b>. Oltin eksporti mamlakat jami eksportining <b>~30% qismini</b> tashkil qilgani bois, yuqori narxlar O'zbekiston tashqi savdo balansini mustahkamlab, so'm kursiga to'g'ridan-to'g'ri likvidlik qalqonini bermoqda;
+• <b>Fed Dekabr FOMC Kutilmasi:</b> Amaldagi stavka <code>3.75% – 4.00%</code>. CME FedWatch fyucherslari 25 bazis punktli pasaytirish ehtimolini <b>68% ga</b> baholamoqda; AQSH 10 yillik Treasuries daromadliligi <b>4.93% – 4.94%</b> oralig'ida;
+• <b>Giperskeylerlar Capex va Qarzlar:</b> Microsoft, Alphabet, Meta va Amazon sun'iy intellekt infratuzilmasi va toza energiya uchun yil boshidan buyon <b>$225 milliardlik</b> obligatsiyalar chiqardi.
 
 💡 <b>Bozorga Ta'siri va FIS Tahlilchi Xulosasi:</b>
-2026-yil oxiriga kelib global moliya arxitekturasida ikkita asosiy qutb shakllanmoqda: yuqori likvidlikka ega xavfsiz aktivlar (Oltin va Treasuries) hamda uzoq muddatli AI infratuzilmasi (Data center va energiya). Portfel boshqaruvchilariga ushbu diversifikatsiyani chuqur inobatga olish tavsiya etiladi.
+2026-yil yakuniga kelib global moliya arxitekturasida ikkita asosiy kuch hukmronlik qilmoqda: real pul oqimiga ega AI infratuzilmasi (S&P 500, chiplar) hamda geosiyosiy himoya aktivlari (Oltin va Energiya). O'zbekiston uchun yuqori oltin narxlari makroiqtisodiy barqarorlikni ta'minlayotgan asosiy omildir.
 
 ━━━━━━━━━━━━━━━━━━━━
 🤖 <i>Avtomatlashtirilgan FIS Global News Agent tomonidan uzatildi.</i>
