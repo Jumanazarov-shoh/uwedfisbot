@@ -573,6 +573,11 @@ Assalomu alaykum! Istalgan moliyaviy termin, formula yoki Vertex keysi bo'yicha 
     await editOrReply(ctx, text, keyboards.backOnly());
   });
 
+  bot.action('menu_cbu_stat', async (ctx) => {
+    await ctx.answerCbQuery();
+    await editOrReply(ctx, knowledge.cbuStatistics, keyboards.backOnly());
+  });
+
   bot.action('menu_about', async (ctx) => {
     await ctx.answerCbQuery();
     await editOrReply(ctx, knowledge.aboutClub, keyboards.backOnly());

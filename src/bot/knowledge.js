@@ -411,5 +411,78 @@ Investitsiya banklari (Goldman Sachs, Morgan Stanley) va strategik konsalting (M
 
 📌 <b>3. Enterprise Value va Equity Value Farqi:</b>
 • <b>Equity Value:</b> Faqat aksiyadorlarga tegishli bo'lgan bozor qiymati (Aksiyalar soni × Narx).
-• <b>Enterprise Value (EV):</b> Kompaniyaning barcha investorlar (aksiyadorlar + qarz beruvchilar) uchun umumiy qiymati: <code>EV = Equity Value + Jami Qarz + Imtiyozli aksiyalar - Kassa</code>.`
+• <b>Enterprise Value (EV):</b> Kompaniyaning barcha investorlar (aksiyadorlar + qarz beruvchilar) uchun umumiy qiymati: <code>EV = Equity Value + Jami Qarz + Imtiyozli aksiyalar - Kassa</code>.`,
+
+  // CBU Statistika Platformasi (Markaziy Bank Rasmiy Ma'lumotlar)
+  cbuStatistics: `📊 <b>O'ZBEKISTON MARKAZIY BANKI STATISTIKA PLATFORMASI (CBUSS)</b>
+🗓 <i>Oxirgi yangilanish: 2026-yil, 2-dekabr</i>
+━━━━━━━━━━━━━━━━━━━━
+
+🏛 <b>CBUSS — Markaziy Bank Statistika Tizimi Haqida</b>
+
+<b>Rasmiy Platforma:</b> <a href="https://cbuss.cbu.uz">cbuss.cbu.uz</a>
+<b>Email Aloqa:</b> stat@cbu.uz
+<b>Maqsad:</b> O'zbekiston iqtisodiyoti bo'yicha rasmiy statistik ma'lumotlar bazasi
+
+━━━━━━━━━━━━━━━━━━━━
+
+📈 <b>ASOSIY STATISTIK BO'LIMLAR:</b>
+
+<b>1️⃣ Makroiqtisodiy Ko'rsatkichlar</b>
+├ • YaIM (Yalpi Ichki Mahsulot)
+├ • Inflyatsiya dinamikasi
+├ • Ish bilan bandlik statistikasi
+└ • Aholi daromadlari va iste'mol
+
+<b>2️⃣ Pul-Kredit Siyosati</b>
+├ • Pul bazasi va pul taklifi (M0, M1, M2, M3)
+├ • Markaziy bank asosiy stavkasi (hozirda 14.0%)
+├ • Valyuta kurslari dinamikasi
+└ • Xalqaro zaxiralar hajmi
+
+<b>3️⃣ Bank Tizimi Ko'rsatkichlari</b>
+├ • Tijorat banklari aktivlari va passivlari
+├ • Kapital yetarligi nisbati (CAR)
+├ • Muammoli kreditlar (NPL) ulushi
+└ • Banklar soni va filiallar tarmog'i
+
+<b>4️⃣ Kreditlar Tahlili</b>
+├ • Kreditlar qoldig'i (jami va tarmoqlar bo'yicha)
+├ • Aholi kreditlari (ipoteka, iste'mol, avtokreditlar)
+├ • Korxonalar kreditlari (sanoat, qishloq xo'jaligi, savdo)
+└ • Kreditlar o'sish sur'ati (yillik %)
+
+<b>5️⃣ Depozitlar Statistikasi</b>
+├ • Depozitlar qoldig'i (milliy va xorijiy valyutada)
+├ • Aholi depozitlari dinamikasi
+├ • Korxonalar depozitlari
+└ • O'rtacha stavkalar (% yillik)
+
+<b>6️⃣ To'lov Tizimi</b>
+├ • Plastik kartalar soni (Uzcard, Humo, Visa, Mastercard)
+├ • Tranzaksiyalar hajmi va qiymati
+├ • Naqdsiz to'lovlar ulushi
+└ • Terminal va bankomat tarmog'i
+
+━━━━━━━━━━━━━━━━━━━━
+
+💡 <b>FOYDALANISH IMKONIYATLARI:</b>
+
+✅ Vaqt seriyalarini ko'rish va Excel/CSV formatda yuklab olish
+✅ Interaktiv grafiklar va jadvallar
+✅ Bo'limlar bo'yicha filtrlash
+✅ Oxirgi ma'lumotlarni real vaqtda kuzatish
+
+━━━━━━━━━━━━━━━━━━━━
+
+🎓 <b>UWED FIS TALABALAR UCHUN AHAMIYATI:</b>
+
+📌 <b>Makroiqtisodiy Tahlil:</b> YaIM o'sishi, inflyatsiya va pul-kredit siyosati o'zgarishlarini kuzatish
+📌 <b>Bank Sektori Tadqiqoti:</b> NPL nisbatlari, kapital yetarligi va likvidlik ko'rsatkichlarini tahlil qilish
+📌 <b>Vertex Keys Yechimi:</b> Real statistik ma'lumotlar asosida biznes-keyslarni mustahkamlash
+📌 <b>Ilmiy Ishlar:</b> Kurs ishlari va diplomlarda rasmiy CBU statistikasiga havolalar
+
+━━━━━━━━━━━━━━━━━━━━
+📱 <i>UWED FIS Bilimlar Bazasi | @uwed_fis</i>
+🔗 <i>CBUSS Platformasi: https://cbuss.cbu.uz</i>`
 };

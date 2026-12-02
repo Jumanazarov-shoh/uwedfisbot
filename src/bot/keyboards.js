@@ -13,6 +13,9 @@ module.exports = {
         Markup.button.callback('🔥 Kun Qizg\'in Xabari', 'menu_hot')
       ],
       [
+        Markup.button.callback('🏛 CBU Statistika', 'menu_cbu_stat')
+      ],
+      [
         Markup.button.callback('🔒 Vertex Keyslar (Yopiq)', 'menu_vertex'),
         Markup.button.callback('🤖 AI Moliyaviy Assistent', 'menu_ai')
       ],
